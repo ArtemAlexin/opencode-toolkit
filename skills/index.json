@@ -1,0 +1,14 @@
+{
+  "skills": [
+    {
+      "name": "issue-pipeline",
+      "version": "3",
+      "files": ["SKILL.md", "references/agent-pipeline.md"]
+    },
+    {
+      "name": "stage-brainstorm",
+      "version": "3",
+      "files": ["SKILL.md", "references/spec-review.md"]
+    }
+  ]
+}

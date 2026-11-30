@@ -1,0 +1,14 @@
+{
+  "commands": [
+    {
+      "name": "issue-pipeline",
+      "description": "Run the issue implementation pipeline",
+      "instruction": "Call the skill tool with id \"issue-pipeline\" and follow its instructions. Treat the preceding text as the command arguments."
+    },
+    {
+      "name": "stage-brainstorm",
+      "description": "Brainstorm a stage or feature",
+      "instruction": "Call the skill tool with id \"stage-brainstorm\" and follow its instructions. Treat the preceding text as the command arguments."
+    }
+  ]
+}
